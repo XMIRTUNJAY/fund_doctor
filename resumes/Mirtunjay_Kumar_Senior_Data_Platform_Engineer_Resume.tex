@@ -1,47 +1,53 @@
 % ============================================================================
 % Mirtunjay Kumar -- Senior Data Platform Engineer Resume
-% Modern, ATS-friendly LaTeX source for Overleaf / TeX Live
+% Clean, ATS-friendly LaTeX resume for Overleaf / TeX Live
 % ============================================================================
 
-\documentclass[a4paper,10pt]{article}
+\documentclass[letterpaper,10pt]{article}
 
 % ------------------------------- Packages ----------------------------------
 \usepackage[margin=0.58in]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{lmodern}
 \usepackage[hidelinks]{hyperref}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{xcolor}
 \usepackage{tabularx}
 \usepackage{array}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
 
 % ------------------------------- Styling -----------------------------------
-\definecolor{Navy}{HTML}{0B2E4A}
-\definecolor{Text}{HTML}{1F2933}
-\definecolor{Muted}{HTML}{4B5563}
-\definecolor{Rule}{HTML}{CBD5E1}
+\definecolor{Navy}{HTML}{12355B}
+\definecolor{Slate}{HTML}{2F3A45}
 
 \pagestyle{empty}
-\urlstyle{same}
 \setlength{\parindent}{0pt}
 \setlength{\tabcolsep}{0pt}
 \renewcommand{\arraystretch}{1.08}
-\color{Text}
 
 \titleformat{\section}
-  {\large\bfseries\color{Navy}}
-  {}{0pt}{}[\vspace{2pt}{\color{Rule}\titlerule[0.7pt]}]
-\titlespacing*{\section}{0pt}{9pt}{5pt}
+  {\large\bfseries\color{Navy}\uppercase}
+  {}{0em}{}[\vspace{-4pt}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{5pt}
 
 \setlist[itemize]{leftmargin=0.16in, label=\textbullet, itemsep=2pt, topsep=2pt, parsep=0pt, partopsep=0pt}
 
-% ------------------------------- Helpers -----------------------------------
-\newcommand{\contactSep}{\hspace{5pt}{\color{Rule}\textbar}\hspace{5pt}}
-\newcommand{\metric}[2]{\textbf{#1}\newline {\footnotesize #2}}
-\newcommand{\project}[1]{\vspace{4pt}\textbf{\color{Navy}#1}\vspace{-2pt}}
-\newcommand{\skillrow}[2]{\textbf{#1} & #2 \\}
+\newcommand{\resumeSubheading}[4]{%
+  \vspace{2pt}
+  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textbf{#2} \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeRole}[2]{%
+  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+  \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\skillRow}[2]{\textbf{#1:} & #2 \\}
 
 % ============================================================================
 \begin{document}
@@ -49,113 +55,90 @@
 
 % -------------------------------- Header ------------------------------------
 \begin{center}
-    {\LARGE \textbf{Mirtunjay Kumar}}\\[-1pt]
-    {\normalsize \color{Navy}\textbf{Senior Data Platform Engineer $\mid$ Assistant Vice President}}\\[3pt]
-    {\small Pune, India (Open to Relocation)\contactSep +91 7550170887\contactSep
-    \href{mailto:mrxubr@gmail.com}{mrxubr@gmail.com}\contactSep
-    \href{https://linkedin.com/in/mirtunjaybgsc}{linkedin.com/in/mirtunjaybgsc}\contactSep
-    GitHub: \href{https://github.com/your-github}{github.com/your-github}}
+    {\Huge \textbf{Mirtunjay Kumar}} \\
+    \vspace{2pt}
+    {\large \color{Navy}\textbf{Senior Data Platform Engineer $\mid$ Assistant Vice President}} \\
+    \vspace{3pt}
+    Pune, India (Open to Relocation) $\mid$
+    \href{mailto:mrxubr@gmail.com}{mrxubr@gmail.com} $\mid$
+    \href{tel:+917550170887}{+91 7550170887} $\mid$
+    \href{https://linkedin.com/in/mirtunjaybgsc}{linkedin.com/in/mirtunjaybgsc}
 \end{center}
-\vspace{-6pt}
+\vspace{-8pt}
 
-% --------------------------- Professional Summary ---------------------------
-\section{Professional Summary}
-Senior Data Platform Engineer and Barclays AVP with 6+ years in Capital Markets, Post-Trade Technology, Market Surveillance, and Regulatory Reporting. Build and optimize Databricks, Apache Spark, Python/PySpark, Delta Lake, and AWS data platforms processing 1.5B+ records/day. Modernized 300+ ETL workflows and 60--90 surveillance feeds across 3 global regions from Informatica, Netezza, and Bash to Lakehouse Architecture. Reduced a key workflow from 3 hours to 25--30 minutes through CDC, Spark tuning, Photon, and Delta optimization. Delivered 50\% infrastructure cost reduction through Databricks billing analytics, cluster rightsizing, and workload optimization. Built ML-powered data quality monitoring with Scikit-learn One-Class SVM, 20+ validation rules, anomaly detection, and Data Observability.
+% ---------------------------- Executive Summary -----------------------------
+\section{Executive Summary}
+Senior Data Platform Engineer and Barclays AVP with 6+ years of experience owning enterprise-scale Capital Markets platforms across Post-Trade Technology, Market Surveillance, Regulatory Reporting, and Compliance Technology. Specialized in Databricks Lakehouse architecture, Apache Spark, PySpark, Delta Lake, AWS, platform observability, cost engineering, and ML-powered Data Quality. Re-engineered 300+ ETL workflows and 60--90 surveillance feeds across 3 global regions, processing 1.5+ billion records and 60 million market events daily; compressed critical runtime latency by 86\% from 3 hours to 25--30 minutes and reduced cloud infrastructure spend by 50\%.
 
-% ------------------------------ Career Highlights ---------------------------
-\section{Career Highlights}
-\begin{tabularx}{\textwidth}{>{\centering\arraybackslash}X >{\centering\arraybackslash}X >{\centering\arraybackslash}X >{\centering\arraybackslash}X >{\centering\arraybackslash}X}
-\metric{300+}{ETL workflows modernized} &
-\metric{60--90}{Surveillance feeds migrated} &
-\metric{3}{Global regions supported} &
-\metric{1.5B+}{Records processed daily} &
-\metric{50\%}{Infrastructure cost reduction} \\
-\metric{3h $\rightarrow$ 25--30m}{Runtime reduction} &
-\metric{10+}{Engineers and BAs mentored} &
-\metric{50+}{Internal recognitions} &
-\metric{2}{Promotions at Barclays} &
-\metric{20+}{DQ validation rules} \\
-\end{tabularx}
-
-% ------------------------------ Technical Skills ----------------------------
-\section{Technical Skills}
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.35in}X}
-\skillrow{Programming}{Python, PySpark, SQL, Spark SQL, Bash}
-\skillrow{Big Data}{Databricks, Apache Spark, Delta Lake, Unity Catalog, Photon, Structured Streaming, Autoloader}
-\skillrow{Cloud}{AWS, Amazon S3, Amazon Athena, AWS Glue, S3 Lifecycle Policies, Glacier Cold Storage Archive}
-\skillrow{Engineering}{CDC, Performance Engineering, Cost Optimization, Lakehouse Architecture, Metadata-driven ETL, Data Platform Engineering, Data Observability, Data Governance, Production Support}
-\skillrow{ML \& DQ}{Scikit-learn, One-Class SVM, Applied Anomaly Detection, Trend Analysis, Statistical Validation, Data Quality Scoring}
-\skillrow{DevOps \& BI}{Git, Databricks-native CI/CD, Release Management, Code Reviews, Deployment Automation, Power BI, SAP BO}
+% ------------------------------- Skills -------------------------------------
+\section{Core Technology Stack}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.65in}X}
+\skillRow{Programming Languages}{Python, PySpark, SQL, Spark SQL, Bash Scripting}
+\skillRow{Big Data Platforms}{Databricks, Apache Spark, Delta Lake, Unity Catalog, Autoloader, Databricks Apps, Photon Engine}
+\skillRow{Pipelines \& Streaming}{Structured Streaming, Change Data Capture (CDC), Metadata-driven ETL Frameworks, Incremental Processing}
+\skillRow{Performance Engineering}{Adaptive Query Execution (AQE), Broadcast Joins, Custom Data Partitioning, Z-Ordering, Spark Execution Tuning, Shuffle Reduction, Aggregation Optimization, Join Optimization, Small-File Mitigation (OPTIMIZE, VACUUM)}
+\skillRow{Cloud Infrastructure}{AWS (Amazon S3, Amazon Athena, AWS Glue, S3 Lifecycle Policies, Glacier Cold Storage Archive)}
+\skillRow{Machine Learning \& DQ}{Scikit-learn, One-Class SVM (Applied Anomaly Detection), Trend Analysis, Statistical Validation, Rule-based Validation, Data Quality Scoring}
+\skillRow{DevOps \& Governance}{Git, CI/CD Pipelines (Databricks-native), Release Management, Code Reviews, Deployment Automation, Platform Observability, Production Support}
+\skillRow{BI \& Reporting}{Power BI, SAP BusinessObjects (SAP BO), Executive \& Operational Dashboards}
 \end{tabularx}
 
 % ---------------------------- Professional Experience -----------------------
 \section{Professional Experience}
-\textbf{Barclays} \hfill Pune, India\\
-\textbf{Assistant Vice President (AVP) -- Data Engineer} \hfill Mar 2026 -- Present\\
-\textbf{Senior Data Engineer} \hfill 2022 -- Mar 2026\\
-\textbf{Data Engineer / Graduate Analyst} \hfill Aug 2020 -- 2022\\[-2pt]
-{\small \color{Muted}Domain: Post-Trade Technology, Market Surveillance, Regulatory Reporting, Compliance Technology}
+\resumeSubheading{Barclays}{Pune, India}{Post-Trade Technology, Market Surveillance, Regulatory Reporting \& Compliance Technology}{Aug 2020 -- Present}
+\resumeRole{Assistant Vice President (AVP) -- Data Engineer}{Mar 2026 -- Present}
+\resumeRole{Senior Data Engineer}{2022 -- Mar 2026}
+\resumeRole{Data Engineer / Graduate Analyst}{Aug 2020 -- 2022}
 
-\project{Enterprise Lakehouse Modernization}
 \begin{itemize}
-  \item \textbf{Led} migration of 300+ ETL workflows and 60--90 market surveillance feeds from Informatica, Netezza, and Bash to Databricks Lakehouse with PySpark, Spark SQL, Delta Lake, Git, and CI/CD, reducing legacy complexity across 3 global regions.
-  \item \textbf{Rebuilt} Informatica transformations as PySpark jobs and Netezza SQL as Spark SQL workloads, replacing Bash scheduling with Databricks-native orchestration to improve maintainability and deployment consistency.
-  \item \textbf{Standardized} metadata-driven ETL patterns in Databricks to solve inconsistent pipeline design across teams, accelerating delivery of new regulatory and surveillance data feeds.
-  \item \textbf{Validated} migrated datasets with downstream consumers, compliance teams, and architecture reviewers to reduce reconciliation risk for multi-market surveillance reporting.
+  \item \textbf{Led} end-to-end cloud migration using Databricks Lakehouse, PySpark, Spark SQL, Delta Lake, Git, and CI/CD to replace Informatica, Netezza, and Bash legacy stacks, solving brittle surveillance processing across 3 global regions and re-architecting 300+ ETL workflows plus 60--90 critical market surveillance feeds.
+  \item \textbf{Converted} Informatica transformations into PySpark scripts and re-wrote complex Netezza SQL into Spark SQL with native Databricks scheduling, eliminating legacy orchestration bottlenecks and improving maintainability for multi-market regulatory data pipelines.
+  \item \textbf{Designed} a reusable metadata-driven ingestion framework in Databricks and Delta Lake to standardize global engineering delivery, reducing structural technical debt and accelerating developer pipeline delivery across regional teams.
+  \item \textbf{Configured} Databricks-native CI/CD pipelines through Git and deployment automation to solve inconsistent regional release processes, standardizing notebook environment promotion and improving production deployment reliability.
+  \item \textbf{Facilitated} architecture review workshops with downstream data consumers and compliance authorities using validated Databricks datasets, resolving multi-market data quality risks and strengthening regulatory dataset validation standards.
+  \item \textbf{Engineered} Spark optimization strategies with PySpark, Delta Lake, AQE, Photon Engine, Broadcast Joins, partition tuning, and execution-plan analysis to remove severe workload bottlenecks, compressing runtime latency by 86\% from 3 hours to 25--30 minutes and securing platform SLA compliance.
+  \item \textbf{Implemented} Change Data Capture (CDC) and incremental processing patterns in Spark to eliminate redundant full-table scans on multi-million row structures, reducing unnecessary compute consumption and improving high-volume pipeline throughput.
+  \item \textbf{Formulated} Delta Lake storage optimization using custom partitioning, Z-Ordering, OPTIMIZE, VACUUM, and small-file mitigation to solve scan-heavy workloads, improving data skipping efficiency and stabilizing large-scale analytical processing.
+  \item \textbf{Tuned} cluster resource profiles with AQE, Photon acceleration, Broadcast Joins, shuffle reduction, join optimization, and aggregation optimization to eliminate infrastructure strain, improve Spark utilization, and reduce over-provisioned compute usage.
+  \item \textbf{Built} a Databricks cost-intelligence system with billing table analytics, SQL, PySpark, and custom engineering dashboards to expose granular DBU consumption and idle clusters, giving global teams actionable visibility into infrastructure cost drivers.
+  \item \textbf{Engineered} an automated billing telemetry rules engine to identify over-provisioned workloads and recommend cluster rightsizing profiles, solving recurring cost leakage and enabling targeted optimization across global Databricks environments.
+  \item \textbf{Delivered} a verified 50\% infrastructure compute cost reduction by targeting scan mitigation, join optimization, shuffle reduction, aggregation tuning, and small-file remediation, materially lowering cloud platform spend without sacrificing regulatory SLAs.
+  \item \textbf{Designed} adaptive Data Quality monitoring with rule-based validation, statistical checks, Scikit-learn, and One-Class SVM models to detect silent ingestion breaks, volume spikes, and distribution shifts across high-stakes surveillance pipelines.
+  \item \textbf{Implemented} 20+ automated validation rules for freshness, null records, duplicates, enums, completeness, audit reconciliation, timeliness, SLA delays, and Data Quality Scoring, reducing manual validation effort and increasing confidence in regulatory datasets.
+  \item \textbf{Integrated} real-time anomaly detection and trend deviation monitoring using Scikit-learn One-Class SVM to surface abnormal data distributions earlier, improving operational observability for market surveillance data flows.
+  \item \textbf{Engineered} immutable audit trail and financial reconciliation capabilities with lineage-aware validation outputs, solving traceability gaps and improving governance for regulatory reporting datasets.
+  \item \textbf{Architected} a long-term archive on Amazon S3, Amazon Athena, S3 Lifecycle Policies, and Glacier Cold Storage to manage multi-year compliance datasets, reducing storage cost while preserving ad-hoc analytical access.
+  \item \textbf{Configured} automated S3 lifecycle transitions and historical cleanup processes to enforce the 7-year regulatory retention mandate, solving cold-data growth challenges and improving long-term platform sustainability.
+  \item \textbf{Scaled} core regulatory analytics pipelines with Databricks, PySpark, SQL, SAP BusinessObjects, and Power BI to support 1.5+ billion daily records and 60 million market-facing order/trade events, enabling global surveillance and compliance reporting.
+  \item \textbf{Optimized} schemas containing 250+ source columns with Spark SQL transformations to derive 75+ financial business attributes, supporting cross-market compliance analytics and daily data submissions to Nasdaq for market abuse analysis.
+  \item \textbf{Created} operational reporting layers with SAP BusinessObjects, Power BI, and EDW query optimization support to resolve downstream compliance reporting latency, improving usability for executive and operational stakeholders.
+  \item \textbf{Provided} Spark tuning guidance, design reviews, code reviews, and technical coaching to 10+ data engineers and business analysts, strengthening clean-code practices and advanced performance engineering capability across the squad.
+  \item \textbf{Managed} multi-region release management, requirement workshops, and production support using CI/CD discipline and platform observability, protecting high-availability operational SLAs for enterprise surveillance workloads.
 \end{itemize}
 
-\project{Databricks Performance Engineering}
+% ------------------------- Achievements and Values --------------------------
+\section{Key Achievements \& Corporate Values}
 \begin{itemize}
-  \item \textbf{Reduced} a key workflow from 3 hours to 25--30 minutes by applying CDC, incremental processing, Spark execution tuning, Delta Lake optimization, Photon acceleration, AQE, and Broadcast Joins, improving SLA compliance by 86\%.
-  \item \textbf{Optimized} Delta Lake storage using custom partitioning, Z-Ordering, OPTIMIZE, VACUUM, and small-file mitigation to reduce full scans and stabilize large analytical workloads.
-  \item \textbf{Tuned} shuffle, join, and aggregation-heavy Spark jobs with PySpark and Spark SQL to lower resource pressure on high-volume pipelines processing multi-million row structures.
-\end{itemize}
-
-\project{Cost Intelligence Platform}
-\begin{itemize}
-  \item \textbf{Built} Databricks billing analytics using system billing tables, SQL, PySpark, and engineering dashboards to identify DBU consumption drivers, idle clusters, over-provisioned workloads, and expensive jobs.
-  \item \textbf{Automated} cluster rightsizing and workload optimization recommendations using billing telemetry, helping teams target scan reduction, join tuning, aggregation tuning, shuffle reduction, and small-file remediation.
-  \item \textbf{Delivered} 50\% infrastructure compute cost reduction by pairing cost visibility with concrete Databricks optimization actions without compromising regulatory platform SLAs.
-\end{itemize}
-
-\project{ML-powered Data Quality Platform}
-\begin{itemize}
-  \item \textbf{Designed} data quality monitoring with Scikit-learn One-Class SVM, statistical validation, and rule-based checks to detect silent ingestion failures, volume spikes, abnormal distributions, and trend deviations.
-  \item \textbf{Implemented} 20+ validation rules for freshness, mandatory fields, nulls, duplicates, enumerations, completeness, audit reconciliation, timeliness, SLA delays, and Data Quality Scoring.
-  \item \textbf{Improved} trust in regulatory datasets by adding anomaly alerts, trend monitoring, lineage-aware validation outputs, and audit trails for financial reconciliation and Data Governance.
-\end{itemize}
-
-\project{AWS Historical Archive}
-\begin{itemize}
-  \item \textbf{Architected} historical archive storage on Amazon S3 with Amazon Athena access to reduce long-term storage cost while keeping compliance data queryable for regulatory analysis.
-  \item \textbf{Configured} S3 Lifecycle Policies and Glacier Cold Storage transitions with automated cleanup to enforce the 7-year regulatory retention mandate and control cold-data growth.
-\end{itemize}
-
-\project{Regulatory Analytics Platform}
-\begin{itemize}
-  \item \textbf{Scaled} Databricks, PySpark, SQL, SAP BusinessObjects, and Power BI reporting pipelines to process 1.5B+ records/day and 60 million market-facing order/trade events for global market surveillance.
-  \item \textbf{Derived} 75+ financial business attributes from 250+ source columns using Spark SQL transformations, supporting cross-market compliance analytics and daily Nasdaq market abuse analysis submissions.
-  \item \textbf{Improved} downstream reporting by optimizing EDW queries and operational dashboards, reducing analysis friction for compliance and surveillance stakeholders.
-\end{itemize}
-
-\project{Leadership}
-\begin{itemize}
-  \item \textbf{Mentored} 10+ engineers and business analysts through Spark tuning guidance, architecture reviews, code reviews, release planning, requirement workshops, and production support practices.
-  \item \textbf{Coordinated} multi-region releases and production issue triage with engineering, business, and compliance stakeholders to maintain high-availability regulatory reporting operations.
+  \item \textbf{Fast-Track Career Progression:} Promoted twice within 6 years at Barclays, advancing from Graduate Analyst to Senior Data Engineer and then Assistant Vice President (AVP).
+  \item \textbf{Corporate Recognitions:} Awarded 50+ internal honors and performance commendations for exceptional technical delivery, platform modernization, and measurable business impact.
+  \item \textbf{Leadership Values:} Formally recognized by executive leadership for embodying Service Excellence and Stewardship during high-stakes platform modernization phases.
+  \item \textbf{Global Modernization Scale:} Re-engineered 300+ legacy ETL workflows and 60--90 surveillance feeds across 3 global regions while supporting 1.5+ billion records and 60 million market events daily.
+  \item \textbf{Optimization \& Savings:} Slashed critical runtime latency by 86\% from 3 hours to 25 minutes and reduced cloud infrastructure spend by 50\% through Databricks performance and cost engineering.
 \end{itemize}
 
 % -------------------------------- Education ---------------------------------
 \section{Education}
-\textbf{Vellore Institute of Technology (VIT)} \hfill 2016 -- 2020\\
-Bachelor of Technology (B.Tech) in Computer Science \& Engineering \hfill CGPA: 8.75 / 10\\
-Class XII (PCM): 88\% \hfill Class X: CGPA 9.6 / 10
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+\textbf{Vellore Institute of Technology (VIT)} & \textbf{2016 -- 2020} \\
+Bachelor of Technology (B.Tech) in Computer Science \& Engineering; CGPA: 8.75 / 10 & \\
+Class XII (PCM): 88\% $\mid$ Class X: CGPA 9.6 & \\
+\end{tabular*}
 
-% -------------------------- Leadership and Recognition ----------------------
-\section{Leadership \& Recognition}
+% ------------------ Volunteer, Culture and Community Leadership -------------
+\section{Volunteer, Culture \& Community Leadership}
 \begin{itemize}
-  \item \textbf{Recognized} with 50+ internal honors and 2 promotions at Barclays for platform modernization, performance engineering, cost optimization, and regulatory data delivery.
-  \item \textbf{Contributed} to engineering culture by organizing sports Olympiads, esports events, team lunches, dinners, and farewell gatherings that improved cross-team engagement.
-  \item \textbf{Demonstrated} Service Excellence and Stewardship during major modernization programs through ownership of architecture reviews, code quality, stakeholder communication, and production support.
+  \item \textbf{Spearheaded} intra-departmental sports tournaments and team Olympiads through end-to-end event planning and execution, boosting cross-functional collaboration and engineering-track engagement.
+  \item \textbf{Organized} corporate social gatherings including team lunches, formal dinners, and professional farewell events, strengthening workplace culture and supporting a welcoming, high-retention team environment.
 \end{itemize}
 
 % ============================================================================
