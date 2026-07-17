@@ -1,0 +1,265 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 3580 >>
+stream
+BT
+/F1 9 Tf
+12 TL
+50 800 Td (HTML  0B2E4A) Tj
+-50 -12 Td
+50 788 Td (HTML  1F2933) Tj
+-50 -12 Td
+50 776 Td (HTML  4B5563) Tj
+-50 -12 Td
+50 764 Td (HTML  CBD5E1) Tj
+-50 -12 Td
+50 752 Td (0pt) Tj
+-50 -12 Td
+50 740 Td (0pt) Tj
+-50 -12 Td
+50 728 Td (1.08) Tj
+-50 -12 Td
+50 716 Td (0pt   [    ]) Tj
+-50 -12 Td
+50 704 Td (0pt  9pt  5pt) Tj
+-50 -12 Td
+50 692 Td ([2] #1     #2) Tj
+-50 -12 Td
+50 680 Td ([1]) Tj
+-50 -12 Td
+50 668 Td ([2] #1   #2 \\\\) Tj
+-50 -12 Td
+50 656 Td (Mirtunjay Kumar \\\\[-1pt]) Tj
+-50 -12 Td
+50 644 Td (Senior Data Platform Engineer $ $ Assistant Vice President \\\\[3pt]) Tj
+-50 -12 Td
+50 632 Td (Pune, India \(Open to Relocation\)  +91 7550170887) Tj
+-50 -12 Td
+50 620 Td (mrxubr@gmail.com) Tj
+-50 -12 Td
+50 608 Td (linkedin.com/in/mirtunjaybgsc) Tj
+-50 -12 Td
+50 596 Td (GitHub: github.com/your-github) Tj
+-50 -12 Td
+50 584 Td (Professional Summary) Tj
+-50 -12 Td
+50 572 Td (Senior Data Platform Engineer and Barclays AVP with 6+ years in Capital Markets, Post-Trade) Tj
+-50 -12 Td
+50 560 Td (Technology, Market Surveillance, and Regulatory Reporting. Build and optimize Databricks,) Tj
+-50 -12 Td
+50 548 Td (Apache Spark, Python/PySpark, Delta Lake, and AWS data platforms processing 1.5B+) Tj
+-50 -12 Td
+50 536 Td (records/day. Modernized 300+ ETL workflows and 60-90 surveillance feeds across 3 global) Tj
+-50 -12 Td
+50 524 Td (regions from Informatica, Netezza, and Bash to Lakehouse Architecture. Reduced a key) Tj
+-50 -12 Td
+50 512 Td (workflow from 3 hours to 25-30 minutes through CDC, Spark tuning, Photon, and Delta) Tj
+-50 -12 Td
+50 500 Td (optimization. Delivered 50\\) Tj
+-50 -12 Td
+50 488 Td (Career Highlights) Tj
+-50 -12 Td
+50 476 Td (>    X >    X >    X >    X >    X) Tj
+-50 -12 Td
+50 464 Td (300+ - ETL workflows modernized) Tj
+-50 -12 Td
+50 452 Td (60-90 - Surveillance feeds migrated) Tj
+-50 -12 Td
+50 440 Td (3 - Global regions supported) Tj
+-50 -12 Td
+50 428 Td (1.5B+ - Records processed daily) Tj
+-50 -12 Td
+50 416 Td (50\\) Tj
+-50 -12 Td
+50 404 Td (Technical Skills) Tj
+-50 -12 Td
+50 392 Td (>    p 1.35in X) Tj
+-50 -12 Td
+50 380 Td (Programming: Python, PySpark, SQL, Spark SQL, Bash) Tj
+-50 -12 Td
+50 368 Td (Big Data: Databricks, Apache Spark, Delta Lake, Unity Catalog, Photon, Structured Streaming,) Tj
+-50 -12 Td
+50 356 Td (Autoloader) Tj
+-50 -12 Td
+50 344 Td (Cloud: AWS, Amazon S3, Amazon Athena, AWS Glue, S3 Lifecycle Policies, Glacier Cold Storage) Tj
+-50 -12 Td
+50 332 Td (Archive) Tj
+-50 -12 Td
+50 320 Td (Engineering: CDC, Performance Engineering, Cost Optimization, Lakehouse Architecture,) Tj
+-50 -12 Td
+50 308 Td (Metadata-driven ETL, Data Platform Engineering, Data Observability, Data Governance,) Tj
+-50 -12 Td
+50 296 Td (Production Support) Tj
+-50 -12 Td
+50 284 Td (ML   DQ: Scikit-learn, One-Class SVM, Applied Anomaly Detection, Trend Analysis, Statistical) Tj
+-50 -12 Td
+50 272 Td (Validation, Data Quality Scoring) Tj
+-50 -12 Td
+50 260 Td (DevOps   BI: Git, Databricks-native CI/CD, Release Management, Code Reviews, Deployment) Tj
+-50 -12 Td
+50 248 Td (Automation, Power BI, SAP BO) Tj
+-50 -12 Td
+50 236 Td (Professional Experience) Tj
+-50 -12 Td
+50 224 Td (Barclays   Pune, India\\\\) Tj
+-50 -12 Td
+50 212 Td (Assistant Vice President \(AVP\) - Data Engineer   Mar 2026 - Present\\\\) Tj
+-50 -12 Td
+50 200 Td (Senior Data Engineer   2022 - Mar 2026\\\\) Tj
+-50 -12 Td
+50 188 Td (Data Engineer / Graduate Analyst   Aug 2020 - 2022\\\\[-2pt]) Tj
+-50 -12 Td
+50 176 Td (Domain: Post-Trade Technology, Market Surveillance, Regulatory Reporting, Compliance) Tj
+-50 -12 Td
+50 164 Td (Technology) Tj
+-50 -12 Td
+ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+4 0 obj
+<< /Length 5085 >>
+stream
+BT
+/F1 9 Tf
+12 TL
+50 800 Td (Enterprise Lakehouse Modernization) Tj
+-50 -12 Td
+50 788 Td (Led migration of 300+ ETL workflows and 60-90 market surveillance feeds from Informatica,) Tj
+-50 -12 Td
+50 776 Td (Netezza, and Bash to Databricks Lakehouse with PySpark, Spark SQL, Delta Lake, Git, and) Tj
+-50 -12 Td
+50 764 Td (CI/CD, reducing legacy complexity across 3 global regions.) Tj
+-50 -12 Td
+50 752 Td (Rebuilt Informatica transformations as PySpark jobs and Netezza SQL as Spark SQL workloads,) Tj
+-50 -12 Td
+50 740 Td (replacing Bash scheduling with Databricks-native orchestration to improve maintainability) Tj
+-50 -12 Td
+50 728 Td (and deployment consistency.) Tj
+-50 -12 Td
+50 716 Td (Standardized metadata-driven ETL patterns in Databricks to solve inconsistent pipeline) Tj
+-50 -12 Td
+50 704 Td (design across teams, accelerating delivery of new regulatory and surveillance data feeds.) Tj
+-50 -12 Td
+50 692 Td (Validated migrated datasets with downstream consumers, compliance teams, and architecture) Tj
+-50 -12 Td
+50 680 Td (reviewers to reduce reconciliation risk for multi-market surveillance reporting.) Tj
+-50 -12 Td
+50 668 Td (Databricks Performance Engineering) Tj
+-50 -12 Td
+50 656 Td (Reduced a key workflow from 3 hours to 25-30 minutes by applying CDC, incremental) Tj
+-50 -12 Td
+50 644 Td (processing, Spark execution tuning, Delta Lake optimization, Photon acceleration, AQE, and) Tj
+-50 -12 Td
+50 632 Td (Broadcast Joins, improving SLA compliance by 86\\) Tj
+-50 -12 Td
+50 620 Td (Optimized Delta Lake storage using custom partitioning, Z-Ordering, OPTIMIZE, VACUUM, and) Tj
+-50 -12 Td
+50 608 Td (small-file mitigation to reduce full scans and stabilize large analytical workloads.) Tj
+-50 -12 Td
+50 596 Td (Tuned shuffle, join, and aggregation-heavy Spark jobs with PySpark and Spark SQL to lower) Tj
+-50 -12 Td
+50 584 Td (resource pressure on high-volume pipelines processing multi-million row structures.) Tj
+-50 -12 Td
+50 572 Td (Cost Intelligence Platform) Tj
+-50 -12 Td
+50 560 Td (Built Databricks billing analytics using system billing tables, SQL, PySpark, and) Tj
+-50 -12 Td
+50 548 Td (engineering dashboards to identify DBU consumption drivers, idle clusters, over-provisioned) Tj
+-50 -12 Td
+50 536 Td (workloads, and expensive jobs.) Tj
+-50 -12 Td
+50 524 Td (Automated cluster rightsizing and workload optimization recommendations using billing) Tj
+-50 -12 Td
+50 512 Td (telemetry, helping teams target scan reduction, join tuning, aggregation tuning, shuffle) Tj
+-50 -12 Td
+50 500 Td (reduction, and small-file remediation.) Tj
+-50 -12 Td
+50 488 Td (Delivered 50\\) Tj
+-50 -12 Td
+50 476 Td (ML-powered Data Quality Platform) Tj
+-50 -12 Td
+50 464 Td (Designed data quality monitoring with Scikit-learn One-Class SVM, statistical validation,) Tj
+-50 -12 Td
+50 452 Td (and rule-based checks to detect silent ingestion failures, volume spikes, abnormal) Tj
+-50 -12 Td
+50 440 Td (distributions, and trend deviations.) Tj
+-50 -12 Td
+50 428 Td (Implemented 20+ validation rules for freshness, mandatory fields, nulls, duplicates,) Tj
+-50 -12 Td
+50 416 Td (enumerations, completeness, audit reconciliation, timeliness, SLA delays, and Data Quality) Tj
+-50 -12 Td
+50 404 Td (Scoring.) Tj
+-50 -12 Td
+50 392 Td (Improved trust in regulatory datasets by adding anomaly alerts, trend monitoring, lineage-) Tj
+-50 -12 Td
+50 380 Td (aware validation outputs, and audit trails for financial reconciliation and Data Governance.) Tj
+-50 -12 Td
+50 368 Td (AWS Historical Archive) Tj
+-50 -12 Td
+50 356 Td (Architected historical archive storage on Amazon S3 with Amazon Athena access to reduce) Tj
+-50 -12 Td
+50 344 Td (long-term storage cost while keeping compliance data queryable for regulatory analysis.) Tj
+-50 -12 Td
+50 332 Td (Configured S3 Lifecycle Policies and Glacier Cold Storage transitions with automated cleanup) Tj
+-50 -12 Td
+50 320 Td (to enforce the 7-year regulatory retention mandate and control cold-data growth.) Tj
+-50 -12 Td
+50 308 Td (Regulatory Analytics Platform) Tj
+-50 -12 Td
+50 296 Td (Scaled Databricks, PySpark, SQL, SAP BusinessObjects, and Power BI reporting pipelines to) Tj
+-50 -12 Td
+50 284 Td (process 1.5B+ records/day and 60 million market-facing order/trade events for global market) Tj
+-50 -12 Td
+50 272 Td (surveillance.) Tj
+-50 -12 Td
+50 260 Td (Derived 75+ financial business attributes from 250+ source columns using Spark SQL) Tj
+-50 -12 Td
+50 248 Td (transformations, supporting cross-market compliance analytics and daily Nasdaq market abuse) Tj
+-50 -12 Td
+50 236 Td (analysis submissions.) Tj
+-50 -12 Td
+50 224 Td (Improved downstream reporting by optimizing EDW queries and operational dashboards, reducing) Tj
+-50 -12 Td
+50 212 Td (analysis friction for compliance and surveillance stakeholders.) Tj
+-50 -12 Td
+50 200 Td (Leadership) Tj
+-50 -12 Td
+50 188 Td (Mentored 10+ engineers and business analysts through Spark tuning guidance, architecture) Tj
+-50 -12 Td
+50 176 Td (reviews, code reviews, release planning, requirement workshops, and production support) Tj
+-50 -12 Td
+50 164 Td (practices.) Tj
+-50 -12 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000003711 00000 n 
+0000003837 00000 n 
+0000008974 00000 n 
+0000009100 00000 n 
+0000009163 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+9212
+%%EOF
